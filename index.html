@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlas EG | Sites & Automação</title>
+    <!-- Importação da Fonte Inter para um visual moderno -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <!-- Logo do WhatsApp com extensão .jpeg -->
+        <img src="img/logo.jpeg" alt="Atlas EG Logo" class="logo-header">
+        <span>Atlas <span>EG</span></span>
+    </div>
+
+    <a href="#contato" class="btn btn-nav">
+        Solicitar orçamento
+    </a>
+</header>
+
+
+<section class="hero">
+
+    <div class="hero-text">
+        <h1>
+            Sites profissionais que colocam sua empresa em <span>outro nível</span>.
+        </h1>
+
+        <p>
+            Criamos sites modernos, personalizados e automações inteligentes para empresas que buscam menos trabalho e mais resultados.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#contato" class="btn">
+                Quero meu site
+            </a>
+        </div>
+    </div>
+
+    <!-- Card Central com a Logo Redonda (.jpeg) e Textos Alinhados -->
+    <div class="hero-card">
+        <div class="hero-card-glow"></div>
+        
+        <!-- Logo do WhatsApp com extensão .jpeg -->
+        <img src="img/logo.jpeg" alt="Atlas EG" class="hero-card-img">
+        
+        <h3>ATLAS <span>EG</span></h3>
+        <p class="hero-card-subtitle">Sites & Automação</p>
+        
+        <span class="badge">Estratégia • Performance</span>
+    </div>
+
+</section>
+
+
+<section class="about">
+    <div class="about-container">
+        <h2>
+            Sua empresa precisa de uma presença digital profissional
+        </h2>
+        <p>
+            Um site bem desenvolvido aumenta a confiança dos clientes, apresenta seus serviços de forma impecável e gera novas oportunidades de negócios 24 horas por dia.
+        </p>
+    </div>
+</section>
+
+
+<section class="services">
+
+    <h2>
+        O que entregamos
+    </h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="card-icon">🚀</div>
+            <h3>Sites Personalizados</h3>
+            <p>
+                Projetos únicos, rápidos e totalmente planejados para representar a autoridade da sua marca.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">📱</div>
+            <h3>Design Responsivo</h3>
+            <p>
+                Seu site funcionando com performance impecável em computadores, tablets e smartphones.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">⚡</div>
+            <h3>Automações</h3>
+            <p>
+                Integração inteligente para otimizar processos, capturar leads e economizar o seu tempo.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="steps">
+
+    <h2>
+        Como funciona
+    </h2>
+
+    <div class="steps-grid">
+
+        <div class="step-card">
+            <div class="step-num">01</div>
+            <h3>Alinhamento</h3>
+            <p>
+                Entendemos as dores da sua empresa, seu público-alvo e definimos os principais objetivos do projeto.
+            </p>
+        </div>
+
+        <div class="step-card">
+            <div class="step-num">02</div>
+            <h3>Desenvolvimento</h3>
+            <p>
+                Criamos a estrutura, o design exclusivo e aplicamos as melhores tecnologias de performance.
+            </p>
+        </div>
+
+        <div class="step-card">
+            <div class="step-num">03</div>
+            <h3>Entrega & Suporte</h3>
+            <p>
+                Colocamos seu site no ar pronto para tracionar novos clientes e damos todo o suporte necessário.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="cta" id="contato">
+    <div class="cta-content">
+        <h2>
+            Pronto para faturar mais com uma estrutura profissional?
+        </h2>
+        <p>
+            Preencha os dados abaixo e envie sua mensagem via WhatsApp.
+        </p>
+        <form id="contactForm" class="contact-form">
+            <div class="form-row">
+                <label for="name">Meu nome</label>
+                <input type="text" id="name" name="name" placeholder="Seu nome" required>
+            </div>
+
+            <div class="form-row">
+                <label for="phone">Telefone</label>
+                <input type="tel" id="phone" name="phone" placeholder="(xx) xxxxx-xxxx" required>
+            </div>
+
+            <div class="form-row">
+                <label for="description">Descrição do negócio</label>
+                <textarea id="description" name="description" rows="4" placeholder="Breve descrição" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-cta">💬 Enviar via WhatsApp</button>
+        </form>
+    </div>
+</section>
+
+
+<footer>
+    <p>
+        © 2026 Atlas EG | Sites & Automação. Todos os direitos reservados.
+    </p>
+</footer>
+
+<script>
+document.getElementById('contactForm')?.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    var desc = document.getElementById('description').value.trim();
+    var msg = 'Olá! Tenho interesse em um site profissional. Meu nome: ' + name + '. Telefone: ' + phone + '. Descrição do negócio: ' + desc;
+    var encoded = encodeURIComponent(msg);
+    var wa = 'https://wa.me/5512997675520?text=' + encoded;
+    window.open(wa, '_blank', 'noopener');
+});
+</script>
+
+</body>
+</html>
